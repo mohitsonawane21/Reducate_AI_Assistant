@@ -1,0 +1,8 @@
+
+streamlit==1.69.0
+ollama==0.6.5
+pypdf==7.4.2
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+pandas==3.1.2
+psutil==7.2.2

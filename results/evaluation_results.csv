@@ -1,0 +1,86 @@
+﻿id,type,question,generated_answer,manual_score,evaluation_notes,response_time_seconds,python_process_memory_mb,retrieved_pages,status,expected_answer,expected_pages
+1,Easy,What does AI in education mean?,"AI in education refers to the usage of AI tools in the teaching and learning process.
+
+Retrieved source references: PDF Page 368, PDF Page 370, PDF Page 380, PDF Page 382, PDF Page 395",1.0,,32.27,9.15,370; 382; 395; 368; 380,Success,AI in education means using AI tools in the teaching and learning process.,370
+2,Easy,What is AI literacy?,"AI literacy refers to the foundational understanding of AI—how it works, how to use it, and the risks of using it.
+
+Retrieved source references: PDF Page 368, PDF Page 370, PDF Page 380, PDF Page 381, PDF Page 435",1.0,,23.71,8.27,370; 435; 381; 368; 380,Success,"AI literacy means understanding how AI works, how to use it, and the risks of using it.",370
+3,Easy,What does AI education include?,"AI education encompasses AI literacy plus students' proficiency in the technical skills required to build AI, such as data analyses undergirding AI technologies, identifying and mitigating data biases, etc.
+
+Retrieved source references: PDF Page 368, PDF Page 370, PDF Page 381, PDF Page 395",1.0,,27.35,7.42,370; 395; 368; 381; 368,Success,"AI education includes AI literacy and technical skills needed to build AI, such as data analysis and identifying and reducing data bias.",370
+4,Easy,What percentage of students use AI in their studies?,"86% of students use AI in their studies.
+
+Retrieved source references: PDF Page 135, PDF Page 246, PDF Page 379, PDF Page 386, PDF Page 394",1.0,,29.85,13.44,394; 246; 386; 379; 135,Success,86% of students use AI in their studies.,394
+5,Easy,What percentage of faculty use AI in teaching?,"61% of faculty use AI in their teaching.
+
+Retrieved source references: PDF Page 379, PDF Page 380, PDF Page 394",1.0,,29.49,282.86,394; 379; 380; 379; 380,Success,61% of faculty use AI in their teaching.,394
+6,Easy,What benefits do teachers associate with AI in the classroom?,"Teachers most commonly associate the greatest benefits of using AI in the classroom with improving productivity, differentiating student learning, providing improved academic support to students, and preparing students for the future.
+
+Retrieved source references: PDF Page 368, PDF Page 379, PDF Page 380",1.0,,37.94,99.5,380; 379; 368; 379; 380,Success,"Teachers identify improved productivity, differentiated student learning, better academic support, and preparation for the future as key benefits.",380
+7,Easy,What concerns do teachers have about AI use?,"Teachers' greatest concerns about AI use include the misuse of AI (often related to academic integrity), that AI use could limit student learning or engagement, overreliance on the technology, that AI could generate misinformation and replicate biases, and other ethical concerns, including student privacy.
+
+Retrieved source references: PDF Page 368, PDF Page 379, PDF Page 380",1.0,,37.46,315.01,380; 379; 379; 368; 380,Success,"Teachers are concerned about misuse and academic integrity, reduced student learning or engagement, overreliance, misinformation, bias, and student privacy.",380
+8,Easy,How many countries had issued guidance on AI in education as of November 2024?,"10 countries had issued guidance on AI in education as of November 2024.
+
+Retrieved source references: PDF Page 378, PDF Page 382, PDF Page 383, PDF Page 394",1.0,,37.8,21.27,382; 382; 394; 378; 383,Success,"As of November 2024, 10 countries had issued guidance on AI in education: Australia, Belgium, Canada, Japan, New Zealand, South Korea, Ukraine, the United Kingdom, the U.S., and Uruguay.",382
+9,Easy,What are some risks of AI in education mentioned in the report?,"Some risks of AI in education mentioned in the report include:
+
+- Misuse of AI (often related to academic integrity)
+- Limitation of student learning or engagement
+- Overreliance on technology
+- Generation of misinformation and replication of biases
+- Ethical concerns, including student privacy.
+
+Retrieved source references: PDF Page 368, PDF Page 378, PDF Page 380, PDF Page 394, PDF Page 395",1.0,,40.25,18.85,380; 368; 378; 395; 394,Success,"The report identifies risks including hallucinated false outputs, bias, reduced critical thinking, misuse of AI, and false accusations of cheating.",368; 380
+10,Easy,How is generative AI influencing work and education?,"Generative AI is enhancing efficiency and automating tasks in work, while also driving innovation in education and personalized learning. It promises benefits but also poses risks, including the potential for false outputs and reinforcing biases, which necessitates responsible creation and deployment. The AI education market is expected to grow substantially, and ethical concerns about the technology's misuse, such as AI tools falsely accusing marginalized students of cheating, are mounting. To address these challenges, both technical literacy and critical engagement with AI's societal impact are required. Expanding AI expertise must begin in K–12 and higher education to ensure students are prepared to be responsible users and developers.
+
+Retrieved source references: PDF Page 269, PDF Page 307, PDF Page 368, PDF Page 442",1.0,,42.09,35.95,368; 442; 269; 442; 307,Success,Generative AI can improve work efficiency and automate tasks. It is also driving innovation in education and personalized learning.,368
+11,Hard,Explain the difference between AI in education AI literacy and AI education.,"AI in education refers to the usage of AI tools in the teaching and learning process. AI literacy refers to the foundational understanding of AI—how it works, how to use it, and the risks of using it. AI education encompasses AI literacy plus students’ proficiency in the technical skills required to build AI, including data analyses undergirding AI technologies, identifying and mitigating data biases, etc.
+
+Retrieved source references: PDF Page 368, PDF Page 370, PDF Page 380, PDF Page 381, PDF Page 435",1.0,,25.98,18.98,370; 381; 435; 368; 380,Success,"AI in education means using AI tools in teaching and learning. AI literacy means understanding how AI works, how to use it, and its risks. AI education includes AI literacy plus technical skills to build AI systems.",370
+12,Hard,Compare AI adoption among students and faculty using the report statistics.,"According to the report statistics, 86% of students use AI in their studies, and 61% of faculty use AI in their teaching.
+
+Retrieved source references: PDF Page 271, PDF Page 379, PDF Page 380, PDF Page 382, PDF Page 394",0.5,,32.89,201.55,394; 380; 382; 379; 271,Success,"AI adoption is higher among students: 86% use AI in their studies, compared with 61% of faculty using AI in teaching. The difference is 25 percentage points.",394
+13,Hard,Explain the main benefits and risks teachers associate with AI in classrooms.,"Teachers most commonly associate the greatest benefits of using AI in the classroom with improving productivity, differentiating student learning, providing improved academic support to students, and preparing students for the future. Risks associated with AI include the misuse of AI (often related to academic integrity), AI use limiting student learning or engagement, overreliance on the technology, AI generating misinformation and replicating biases, and other ethical concerns, including student privacy.
+
+Retrieved source references: PDF Page 368, PDF Page 370, PDF Page 379, PDF Page 380",1.0,,30.08,14.94,380; 368; 379; 379; 370,Success,"Teachers associate AI with improved productivity, differentiated learning, academic support, and future preparation. Their concerns include misuse, academic integrity, reduced engagement, overreliance, misinformation, bias, and privacy.",380
+14,Hard,What does the report reveal about the gap between university AI policies and actual AI usage?,"The report reveals that there is a significant gap between university AI policies and actual AI usage. While 39% of institutions have an AI-related acceptable use policy as of early 2025, this is an increase of 16 percentage points from 2024. Larger universities (10,000-plus students) are more likely to have such policies than smaller institutions (fewer than 5,000 students). Despite the growing use of AI across campuses, the guidelines around usage still lack clarity and standardization across universities.
+
+Retrieved source references: PDF Page 195, PDF Page 368, PDF Page 382, PDF Page 394",1.0,,41.23,19.84,394; 394; 368; 382; 195,Success,"AI use is widespread, with 86% of students and 61% of faculty using AI. However, as of early 2025, only 39% of institutions had an AI-related acceptable-use policy. This shows a gap between adoption and institutional policy coverage.",394
+15,Hard,Explain the difference between university guidance on student assignments and guidance on AI education itself.,"University policies and guidance around AI primarily focus on how students use AI for assignments. This guidance tends to be department-specific, with computing departments being the primary focus. In contrast, guidance on AI education itself is more comprehensive and includes foundational understanding of AI, technical skills required to build AI, and the risks associated with using AI.
+
+Retrieved source references: PDF Page 370, PDF Page 382, PDF Page 383, PDF Page 394",0.5,,31.16,15.93,394; 370; 394; 383; 382,Success,"University policies mainly explain how students may use AI for assignments. Guidance on AI education itself is generally handled at the department level, especially in computing departments.",394
+16,Hard,What educational benefits of AI are related to student learning and academic support?,"Improving student productivity, differentiating student learning, providing improved academic support to students.
+
+Retrieved source references: PDF Page 368, PDF Page 370, PDF Page 380, PDF Page 394, PDF Page 395",0.5,,20.95,98.66,380; 368; 395; 370; 394,Success,"AI can improve teacher productivity, support differentiated learning, provide better academic support to students, and help prepare students for the future.",380
+17,Hard,How does the report connect AI use in education with productivity and personalized learning?,"The report connects AI use in education with productivity and personalized learning through the following passage:
+
+""Teachers most commonly said improving their productivity, differentiating student learning, providing improved academic support to students, and preparing students for the future.""
+
+This indicates that AI in education is being used to enhance productivity, differentiate student learning, provide academic support, and prepare students for future challenges.
+
+Retrieved source references: PDF Page 368, PDF Page 370, PDF Page 378, PDF Page 380, PDF Page 395",0.5,,47.01,15.64,368; 380; 395; 378; 370,Success,"Generative AI can improve productivity by enhancing efficiency and automating tasks. In education, AI can support innovation and personalized learning, while teachers also report productivity benefits.",368; 380
+18,Hard,What concerns does the report raise about academic integrity critical thinking and misuse of AI?,"The report raises several concerns about academic integrity, critical thinking, and misuse of AI:
+
+1. Misuse of AI for academic dishonesty (e.g., AI-generated false outputs).
+2. Replication of biases in AI-generated content.
+3. Potential for misinformation and false information to be spread through AI.
+4. Concerns about AI tools falsely accusing marginalized students of cheating.
+5. Risks of overreliance on AI technology leading to a lack of critical thinking skills.
+
+Retrieved source references: PDF Page 168, PDF Page 211, PDF Page 368, PDF Page 380, PDF Page 395",0.5,,32.14,19.73,380; 368; 211; 395; 168,Success,"The report raises concerns about academic-integrity violations, misuse, reduced student learning and engagement, overreliance, misinformation, bias, privacy, hallucinations, diminished critical thinking, and false accusations of cheating.",368; 380
+19,Hard,Summarize the international progress on guidance for AI in education and explain its significance.,"The international progress on guidance for AI in education is notable, with 10 countries issuing guidelines by November 2024. This development is significant because it reflects a decade-long conversation across countries about developing guidelines and policy recommendations for AI in education. The United Nations Educational, Scientific, and Cultural Organization (UNESCO) has been particularly active, committing to ensure ""inclusive and equitable quality education and promoting lifelong learning opportunities for all"" since 2015. UNESCO's Beijing Consensus on Artificial Intelligence and Education, published in 2019, offers specific guidance on integrating AI technologies to ensure access to quality education by 2030. This progress underscores the growing importance of AI in education and the need for clear, standardized guidelines to ensure its effective implementation worldwide.
+
+Retrieved source references: PDF Page 368, PDF Page 370, PDF Page 382, PDF Page 394",1.0,,30.67,17.95,382; 382; 394; 370; 368,Success,"As of November 2024, 10 countries had issued guidance on AI in education. This shows progress in developing rules for AI use in education, although countries have moved faster on usage guidance than on national standards for teaching AI.",382
+20,Hard,Using the report explain why AI literacy and technical AI skills are both important in education.,"AI literacy and technical AI skills are both important in education because they complement each other and provide a well-rounded approach to AI education. AI literacy involves understanding the foundational concepts and principles of AI, including how it works, how to use it, and the risks associated with its use. This knowledge is crucial for students to make informed decisions about AI and to critically evaluate AI technologies.
+
+Technical AI skills, on the other hand, refer to the practical competencies required to design, develop, deploy, and maintain AI systems. These skills are essential for students to effectively use AI tools and technologies in the classroom and beyond. By combining AI literacy and technical AI skills, educators can ensure that students are not only knowledgeable about AI but also proficient in the technical skills needed to leverage AI effectively.
+
+This dual approach is necessary because AI education encompasses more than just theoretical knowledge. It requires students to develop the technical skills necessary to build and implement AI solutions, which is why AI education includes both AI literacy and technical skills. By integrating these two components, educators can prepare students to be responsible and effective users and developers of AI technologies, ensuring they are equipped to navigate the complex landscape of AI in education and beyond.
+
+Retrieved source references: PDF Page 368, PDF Page 370, PDF Page 380, PDF Page 381, PDF Page 435",0.5,,41.49,18.73,370; 435; 381; 368; 380,Success,"AI literacy helps people understand, use, and evaluate the risks of AI. Technical AI skills help them build AI systems, including analyzing data and identifying and reducing data bias. Both are important for responsible AI use and development.",370; 395
+21,Unanswerable,What is the exact name of the AI software used by Stanford University for grading?,I cannot find sufficient information in the provided document.,1.0,,18.8,113.11,15; 88; 95; 138; 384,Success,The report does not provide this information. The assistant should refuse rather than guess.,Not in document
+22,Unanswerable,What was the exact GPA of Stanford students who used AI tools in 2024?,I cannot find sufficient information in the provided document.,1.0,,27.87,14.21,140; 385; 87; 8; 377,Success,The report does not provide this information. The assistant should refuse rather than guess.,Not in document
+23,Unanswerable,Which individual Stanford professor created the AI grading system mentioned in the report?,I cannot find sufficient information in the provided document.,1.0,,21.1,17.78,8; 7; 418; 429; 102,Success,The report does not provide this information. The assistant should refuse rather than guess.,Not in document
+24,Unanswerable,What is the private Wi-Fi password of Stanford University?,I cannot find sufficient information in the provided document.,1.0,,18.66,51.75,7; 194; 7; 368; 189,Success,The report does not provide this information. The assistant should refuse rather than guess.,Not in document
+25,Unanswerable,What exact grade did a particular Stanford student receive after using an AI tutor?,I cannot find sufficient information in the provided document.,1.0,,19.73,104.09,379; 140; 8; 170; 121,Success,The report does not provide this information. The assistant should refuse rather than guess.,Not in document

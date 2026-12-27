@@ -1,0 +1,42 @@
+AI-ENABLED CAMPUS READINESS ASSESSMENT
+PART C - REDUCATE AI ASSISTANT
+
+OBJECTIVE
+Identify 25 private Indian universities that demonstrate potential for adopting AI-enabled campus solutions.
+
+SCORING FRAMEWORK (100 POINTS)
+
+1. AI Research and Academic Programmes - 30 points
+Evaluate AI/ML programmes, dedicated AI centres, faculty research, publications and projects.
+
+2. Digital Infrastructure - 20 points
+Evaluate GPU infrastructure, cloud laboratories, high-performance computing, digital learning platforms and smart-campus facilities.
+
+3. Industry Partnerships and Innovation - 20 points
+Evaluate technology partnerships, industry-sponsored laboratories, internships, incubation centres and applied research.
+
+4. Placements and Career Development - 15 points
+Evaluate published placement reports, recruiter participation, internships and career-development programmes.
+
+5. Campus Scale and Student Reach - 10 points
+Evaluate student population, campus network, institutional reach and potential scale of AI deployment.
+
+6. Public Evidence Quality - 5 points
+Evaluate availability, recency and credibility of official and independent public sources.
+
+SCORING RULES
+- Award points only when supported by public evidence.
+- Use official university sources and independent government data.
+- Do not assume missing evidence means poor performance.
+- Mark unavailable information as N/A until verified.
+- Do not confuse overall NIRF rank with AI readiness.
+- Keep source URLs for every major scoring decision.
+
+LIMITATIONS
+This is a desk-research assessment, not an on-site infrastructure audit.
+University-published information may not be independently audited.
+The results indicate potential AI-campus readiness, not guaranteed adoption.
+
+REFERENCE
+National Institutional Ranking Framework (NIRF), India Rankings 2025:
+https://www.nirfindia.org/Rankings/2025/UniversityRanking.html
