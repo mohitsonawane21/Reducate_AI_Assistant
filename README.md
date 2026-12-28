@@ -1,404 +1,254 @@
-\# Reducate AI Assistant
+# Reducate AI Assistant
 
+### Offline | Privacy-Focused | Evidence-Based Document Question Answering
 
+An offline AI-powered document assistant that answers questions from PDF documents using a locally running Small Language Model (SLM), semantic search, and evidence-based retrieval.
 
-An offline, privacy-focused AI assistant that answers questions from a public PDF document using a locally running Small Language Model (SLM), semantic search, and evidence-based retrieval.
+**GitHub Repository:** [Reducate AI Assistant](https://github.com/mohitsonawane21/Reducate_AI_Assistant)
 
+---
 
+## 1. Project Overview
 
-\## Project Overview
+Reducate AI Assistant demonstrates how universities can use on-device AI to retrieve information from large documents while keeping document processing and answer generation on the user's computer.
 
+The system uses a local language model to generate answers from retrieved document passages and provides supporting page references for verification.
 
+## 2. Key Features
 
-This project demonstrates how universities can use on-device AI for document-based question answering while keeping document processing and answer generation on the user's computer.
+- Local AI inference using Ollama.
+- Qwen 2.5 with 1.5 billion parameters.
+- Semantic search using BGE-base-en-v1.5.
+- FAISS vector database for efficient retrieval.
+- PDF document processing and text extraction.
+- Evidence-based answers with source page references.
+- Evidence-verification step to reduce unsupported answers.
+- Interactive Streamlit web interface.
+- Evaluation using 25 test questions.
 
+## 3. System Architecture
 
+The application follows this workflow:
 
-\### Key Features
+**PDF Document → Text Extraction → Text Chunking → Embeddings → FAISS Retrieval → Evidence Verification → Local LLM → Answer with Sources**
 
+### Technology Stack
 
+| Component | Technology |
+|---|---|
+| Programming Language | Python 3.11 |
+| Local AI Runtime | Ollama |
+| Language Model | Qwen 2.5 (1.5B) |
+| Embedding Model | BGE-base-en-v1.5 |
+| Vector Database | FAISS |
+| PDF Processing | PyPDF |
+| User Interface | Streamlit |
+| Data Processing | Pandas |
+| System Monitoring | psutil |
 
-\- Runs locally using Ollama.
-
-\- Uses Qwen 2.5 (1.5B parameters).
-
-\- Retrieves relevant passages using FAISS.
-
-\- Uses BGE-base-en-v1.5 for semantic embeddings.
-
-\- Answers questions from the Stanford AI Index Report 2025.
-
-\- Displays retrieved passages and source page references.
-
-\- Includes an evidence-verification step to reduce unsupported answers.
-
-\- Provides an interactive Streamlit interface.
-
-
-
-\## Technology Stack
-
-
-
-\- Python 3.11
-
-\- Ollama
-
-\- Qwen 2.5 (1.5B)
-
-\- Sentence Transformers
-
-\- BGE-base-en-v1.5
-
-\- FAISS
-
-\- Streamlit
-
-\- Pandas
-
-\- PyPDF
-
-\- psutil
-
-
-
-\## Project Structure
-
-
+## 4. Project Structure
 
 ```text
-
-Reducate\_AI\_Assistant/
-
+Reducate_AI_Assistant/
+│
 ├── app.py
-
-├── requirements.txt
-
-├── .gitignore
-
 ├── README.md
-
+├── requirements.txt
+├── .gitignore
+├── Project_Note_Mohit_Sonawane.pdf
+│
 ├── documents/
-
-│   └── hai\_ai\_index\_report\_2025.pdf
-
+│   └── hai_ai_index_report_2025.pdf
+│
 ├── src/
-
 │   ├── assistant.py
-
 │   ├── chunker.py
-
-│   ├── pdf\_processor.py
-
+│   ├── pdf_processor.py
 │   ├── retriever.py
-
-│   └── search\_test.py
-
+│   └── search_test.py
+│
 ├── evaluation/
-
-│   ├── check\_retrieval.py
-
+│   ├── check_retrieval.py
 │   ├── evaluate.py
-
-│   ├── fill\_answer\_key.py
-
+│   ├── fill_answer_key.py
 │   └── questions.csv
-
+│
 ├── results/
-
 │   ├── chunks.json
-
 │   ├── metadata.json
-
 │   ├── faiss.index
-
-│   └── evaluation\_results.csv
-
-└── university\_research/
-
-&#x20;   ├── calculate\_scores.py
-
-&#x20;   ├── evidence\_register.csv
-
-&#x20;   ├── final\_university\_ranking.csv
-
-&#x20;   ├── research\_sources.txt
-
-&#x20;   ├── scoring\_methodology.txt
-
-&#x20;   ├── top5\_justification.txt
-
-&#x20;   ├── university\_scoring.csv
-
-&#x20;   └── university\_scoring\_backup.csv
-
+│   └── evaluation_results.csv
+│
+└── university_research/
+    ├── calculate_scores.py
+    ├── evidence_register.csv
+    ├── final_university_ranking.csv
+    ├── research_sources.txt
+    ├── scoring_methodology.txt
+    ├── top5_justification.txt
+    ├── university_scoring.csv
+    └── university_scoring_backup.csv
 ```
 
+## 5. Installation and Setup
 
+### Requirements
 
-\## Installation and Setup
+- Windows, Linux, or macOS
+- Python 3.11
+- Ollama
+- Internet connection for initial dependency and model downloads
 
-
-
-\### Requirements
-
-
-
-\- Windows, Linux, or macOS
-
-\- Python 3.11
-
-\- Ollama
-
-\- Internet connection for initial model and embedding downloads
-
-
-
-\### Step 1: Clone the repository
-
-
+### Step 1: Clone the repository
 
 ```bash
-
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
-
-cd Reducate\_AI\_Assistant
-
+git clone https://github.com/mohitsonawane21/Reducate_AI_Assistant.git
+cd Reducate_AI_Assistant
 ```
 
+### Step 2: Create a virtual environment
 
-
-\### Step 2: Create a virtual environment
-
-
-
-On Windows:
-
-
+For Windows:
 
 ```bash
-
 py -3.11 -m venv venv
-
-venv\\Scripts\\activate
-
+venv\Scripts\activate
 ```
 
-
-
-Install dependencies:
-
-
+Install the dependencies:
 
 ```bash
-
 pip install -r requirements.txt
-
 ```
 
+### Step 3: Install and configure Ollama
 
+Download Ollama from:
 
-\### Step 3: Install and download the local language model
+https://ollama.com/
 
-
-
-Install Ollama from https://ollama.com/
-
-
-
-Download the model:
-
-
+Download the local language model:
 
 ```bash
-
 ollama pull qwen2.5:1.5b
-
 ```
 
+Ensure Ollama is running before launching the application.
 
+### Step 4: Prepare the document index
 
-Ensure Ollama is running before starting the application.
-
-
-
-\### Step 4: Prepare the document index
-
-
-
-Run these commands from the project root directory:
-
-
+Run these commands from the project root:
 
 ```bash
-
-py src/pdf\_processor.py
-
+py src/pdf_processor.py
 py src/chunker.py
-
 py src/retriever.py
-
 ```
 
-
-
-The chunking script extracts PDF text and creates chunks. The retrieval script downloads or loads the BGE embedding model and creates the FAISS index.
-
-
+These scripts extract PDF text, create text chunks, generate semantic embeddings, and build the FAISS index.
 
 The embedding model is downloaded automatically during its first use.
 
-
-
-\### Step 5: Start the application
-
-
+### Step 5: Launch the application
 
 ```bash
-
-streamlit run app.py
-
+py -3.11 -m streamlit run app.py
 ```
 
+Open the local URL displayed in the terminal:
 
+```text
+http://localhost:8501
+```
 
-Open the local Streamlit URL displayed in the terminal, usually:
+**Setup note:** The first installation can take longer than 10 minutes because of dependency installation, model downloads, and indexing. Subsequent launches are faster when dependencies, models, and the index are already available.
 
+## 6. Document Used
 
+**Stanford AI Index Report 2025**
 
-`http://localhost:8501`
+- Source: Stanford Institute for Human-Centered Artificial Intelligence.
+- Document length: 457 PDF pages.
+- Purpose: Demonstrate document-based question answering and evidence retrieval.
 
-
-
-\*\*Note:\*\* The first-time setup may take longer than 10 minutes because of package installation, model downloads, and document indexing. Subsequent launches are faster when the required models and index are already available.
-
-
-
-\## Evaluation
-
-
+## 7. Evaluation and Performance
 
 The system was evaluated using 25 questions:
 
+- 10 Easy questions
+- 10 Hard questions
+- 5 Unanswerable questions
 
+### Recorded Evaluation Results
 
-\- 10 easy questions
-
-\- 10 hard questions
-
-\- 5 unanswerable questions
-
-
-
-\### Recorded Evaluation Results
-
-
-
-| Metric | Result |
-
+| Evaluation Metric | Result |
 |---|---:|
+| Total Questions | 25 |
+| Overall Manual Score | 88% |
+| Answerable Question Score | 85% |
+| Correct Unanswerable Refusals | 5/5 |
+| Average Response Time | 31.12 seconds |
 
-| Total questions | 25 |
+The evaluation compared the assistant before and after adding an evidence-verification step.
 
-| Overall manual score | 88% |
+The verification step improved refusal performance on unanswerable questions, although it increased response latency.
 
-| Answerable question score | 85% |
+These are results from the recorded evaluation run, not guaranteed performance on other documents or hardware.
 
-| Correct refusals for unanswerable questions | 5/5 |
+Detailed results are available in:
 
-| Average response time | 31.12 seconds |
+`results/evaluation_results.csv`
 
+## 8. Privacy and On-Device AI
 
+The application uses Ollama to run the language model locally.
 
-These results are from the recorded evaluation run. They are not a guarantee of performance on other documents or hardware.
+Document retrieval and answer generation take place on the user's computer instead of relying on a paid cloud LLM API.
 
+Internet access is required initially to download dependencies and models. Once these are available, the assistant can operate locally.
 
+## 9. University Research Module
 
-The evaluation also compared the assistant before and after adding an evidence-verification step. The verification step improved refusal performance on unanswerable questions, with increased response latency.
+The project also includes a comparative research module covering 25 Indian private and deemed-to-be institutions.
 
+Universities are assessed using six weighted criteria:
 
-
-\## Privacy and On-Device AI
-
-
-
-The language model runs locally through Ollama. Document retrieval and answer generation are performed on the user's computer instead of using a paid cloud LLM API.
-
-
-
-Internet access is needed initially to install dependencies and download the language and embedding models. Once downloaded, the assistant can operate locally, provided the required models and files are available.
-
-
-
-\## University Research
-
-
-
-The university research module compares 25 Indian private and deemed-to-be institutions using six weighted criteria:
-
-
-
-1\. AI research and academic programmes
-
-2\. Digital infrastructure
-
-3\. Industry partnerships and innovation
-
-4\. Placements and career development
-
-5\. Campus scale and student reach
-
-6\. Public evidence quality
-
-
+1. AI Research and Academic Programmes – 30%
+2. Digital Infrastructure – 20%
+3. Industry Partnerships and Innovation – 20%
+4. Placements and Career Development – 15%
+5. Campus Scale and Student Reach – 10%
+6. Public Evidence Quality – 5%
 
 The scores are preliminary desk-research estimates based on collected public information. They are not official university rankings or independently audited AI-readiness assessments.
 
+Research files are available in the `university_research/` directory.
 
+## 10. Limitations
 
-\## Limitations
+- Currently designed around one PDF document.
+- Response time depends on hardware and model availability.
+- Answer quality depends on document content and retrieved passages.
+- University scores require further verification using updated public evidence.
+- Evaluation includes manually scored questions.
 
+## 11. Future Improvements
 
+- Support multiple PDF documents.
+- Improve retrieval accuracy.
+- Reduce response latency.
+- Add multilingual question answering.
+- Improve automated hallucination evaluation.
+- Expand university research using verified public datasets.
 
-\- The assistant is currently designed around one PDF document.
+## 12. Author
 
-\- Response time depends on hardware and model availability.
+**Mohit Dinesh Sonawane**
 
-\- Retrieval and answer quality depend on the document and selected passages.
-
-\- University scores require further verification using updated public evidence.
-
-\- The evaluation uses a manually scored question set.
-
-
-
-\## Future Improvements
-
-
-
-\- Support multiple PDF documents.
-
-\- Improve retrieval accuracy.
-
-\- Reduce response latency.
-
-\- Add multilingual question answering.
-
-\- Improve automated hallucination evaluation.
-
-\- Expand university research using verified public datasets.
-
-
-
-\## Author
-
-
-
-\*\*Mohit Dinesh Sonawane\*\*  
-
-Computer Engineering Student  
+Computer Engineering Student
 
 AI and Data Science Project – Reducate AI Assistant
 
+---
 
-
+*Developed as a practical project demonstrating offline AI, document intelligence, semantic retrieval, and evidence-based question answering.*
