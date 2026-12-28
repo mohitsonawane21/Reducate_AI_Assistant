@@ -85,7 +85,7 @@ Reducate_AI_Assistant/
     ├── final_university_ranking.csv
     ├── research_sources.txt
     ├── scoring_methodology.txt
-    ├── top5_justification.txt
+    ├── top5_justification.md
     ├── university_scoring.csv
     └── university_scoring_backup.csv
 ```
